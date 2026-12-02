@@ -53,8 +53,9 @@ This project is a React Native mobile application developed during the Google De
 
 1. Clone this repository.
 2. Install dependencies using `npm install`.
-3. Set up the envoriment (Xcode or Android Studio).
-4. Start the app using `npm run start`.
+3. Set up the environment (Xcode or Android Studio).
+4. Create a Firebase project, download its `google-services.json` and put it in `android/app/` (the file is not in the repo).
+5. Start the app using `npm run start`.
 
 
 
